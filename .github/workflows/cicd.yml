@@ -23,7 +23,7 @@ jobs:
         run: echo "Deploying the code"
 
   deploy:
-    needs: [buid,test]
+    needs: [build, test]
     runs-on: ubuntu-latest
     steps:
       - name: Deploying on the machine
